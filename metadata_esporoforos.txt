@@ -1,0 +1,16 @@
+OTUID	Individuo	Microbiota	Estadio	Origen	BarcodeSequence
+F1	E1	Eubiosis	Esporoforo	E1	TAAGGCGA
+F2	E2	Eubiosis	Esporoforo	E6	CGTACTAG
+F3	E3	Eubiosis	Esporoforo	E7	AGGCAGAA
+F4	E4	Eubiosis	Esporoforo	E11	TCCTGAGC
+F5	E5	Eubiosis	Esporoforo	E10	GGACTCCT
+F6	D1	Disbiosis	Esporoforo	D1-29	TAAGGCGA
+F7	D2	Disbiosis	Esporoforo	D1-66	CGTACTAG
+F8	D3	Disbiosis	Esporoforo	D1-41	AGGCAGAA
+F9	D4	Disbiosis	Esporoforo	D1-45	TCCTGAGC
+F10	D5	Disbiosis	Esporoforo	D1-46	GGACTCCT
+F11	A1	Antibiotico	Esporoforo	D2-4	TAAGGCGA
+F12	A2	Antibiotico	Esporoforo	D2-6	CGTACTAG
+F13	A3	Antibiotico	Esporoforo	D2-34	AGGCAGAA
+F14	A4	Antibiotico	Esporoforo	D2-20	TCCTGAGC
+F15	A5	Antibiotico	Esporoforo	D2-33	GGACTCCT
